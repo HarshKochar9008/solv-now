@@ -7,7 +7,6 @@ env/
 venv/
 ENV/
 .venv
-.env
 *.db
 *.sqlite
 .DS_Store
@@ -19,3 +18,5 @@ dist/
 build/
 *.egg-info/
 
+config.bat
+node_modules
